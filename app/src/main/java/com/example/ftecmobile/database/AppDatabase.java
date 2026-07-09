@@ -32,7 +32,7 @@ import com.example.ftecmobile.database.Entity.UsuarioEntity;
                 , PartidaEntity.class, ConviteEntity.class, PropriedadeEntity.class, QuadraEntity.class
                 , ParticipacaoEntity.class, FeedbackEntity.class
         },
-        version = 7,
+        version = 8,
         exportSchema = false
 )
 @TypeConverters(Converters.class)

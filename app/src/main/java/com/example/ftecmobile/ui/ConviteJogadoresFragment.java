@@ -208,6 +208,8 @@ public class ConviteJogadoresFragment extends Fragment {
                             convite.setStatus("PENDENTE");
 
                             conviteRepository.inserir(convite, resultado -> {
+                                criarParticipacaoPendente(partidaSelecionada.getId(), usuario.getId());
+
                                 if (!isAdded()) return;
 
                                 UsuarioAdapter.desabilitarBotaoConvidar(holder);
@@ -217,8 +219,6 @@ public class ConviteJogadoresFragment extends Fragment {
                                         "Convite enviado para " + usuario.getNome(),
                                         Toast.LENGTH_SHORT
                                 ).show();
-
-                                criarParticipacaoPendente(partidaSelecionada.getId(), usuario.getId());
                             });
                         });
                     })
@@ -277,7 +277,7 @@ public class ConviteJogadoresFragment extends Fragment {
 
     private void criarParticipacaoPendente(int idPartida, int idJogador) {
         participacaoRepository.existeParticipacaoJogador(idPartida, idJogador, existe -> {
-            if (!isAdded() || existe) return;
+            if (existe) return;
 
             ParticipacaoEntity participacao = new ParticipacaoEntity();
             participacao.setIdPartida(idPartida);

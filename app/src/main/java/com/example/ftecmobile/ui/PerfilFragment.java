@@ -20,6 +20,7 @@ import com.example.ftecmobile.Utils.SessionManager;
 import com.example.ftecmobile.database.Entity.UsuarioEntity;
 import com.example.ftecmobile.repository.FeedbackRepository;
 import com.example.ftecmobile.repository.JogadorRepository;
+import com.example.ftecmobile.repository.ProprietarioRepository;
 import com.example.ftecmobile.repository.UsuarioRepository;
 
 public class PerfilFragment extends Fragment {
@@ -33,6 +34,7 @@ public class PerfilFragment extends Fragment {
 
     private UsuarioRepository usuarioRepository;
     private JogadorRepository jogadorRepository;
+    private ProprietarioRepository proprietarioRepository;
     private FeedbackRepository feedbackRepository;
 
     public PerfilFragment() {
@@ -60,6 +62,7 @@ public class PerfilFragment extends Fragment {
 
         usuarioRepository = new UsuarioRepository(requireContext());
         jogadorRepository = new JogadorRepository(requireContext());
+        proprietarioRepository = new ProprietarioRepository(requireContext());
         feedbackRepository = new FeedbackRepository(requireContext());
         carregarPerfil();
 
@@ -131,7 +134,7 @@ public class PerfilFragment extends Fragment {
             btnListarQuadras.setVisibility(isProprietario ? View.VISIBLE : View.GONE);
 
             if (isProprietario) {
-                txtMediaAvaliacao.setVisibility(View.GONE);
+                carregarMediaAvaliacaoProprietario(idUsuario);
             } else {
                 carregarMediaAvaliacao(idUsuario);
             }
@@ -151,6 +154,25 @@ public class PerfilFragment extends Fragment {
                 }
 
                 txtMediaAvaliacao.setText("⭐ " + String.format("%.1f", jogador.getMedia())
+                        + " - " + totalAvaliacoes + " avaliações ");
+                txtMediaAvaliacao.setVisibility(View.VISIBLE);
+            });
+        });
+    }
+
+    private void carregarMediaAvaliacaoProprietario(int idUsuario) {
+        proprietarioRepository.buscarPorIdUsuario(idUsuario, proprietario -> {
+            if (!isAdded() || proprietario == null) return;
+
+            feedbackRepository.contarPorAvaliado(idUsuario, totalAvaliacoes -> {
+                if (!isAdded()) return;
+
+                if (totalAvaliacoes == null || totalAvaliacoes == 0) {
+                    txtMediaAvaliacao.setVisibility(View.GONE);
+                    return;
+                }
+
+                txtMediaAvaliacao.setText("⭐ " + String.format("%.1f", proprietario.getMedia())
                         + " - " + totalAvaliacoes + " avaliações ");
                 txtMediaAvaliacao.setVisibility(View.VISIBLE);
             });

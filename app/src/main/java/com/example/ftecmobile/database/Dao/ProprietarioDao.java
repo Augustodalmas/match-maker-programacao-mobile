@@ -21,4 +21,7 @@ public interface ProprietarioDao {
 
     @Query("SELECT EXISTS(SELECT 1 FROM proprietario WHERE cnpj = :cnpj)")
     boolean existeCnpj(String cnpj);
+
+    @Query("UPDATE proprietario SET media = :media WHERE idUsuario = :idUsuario")
+    void atualizarMedia(int idUsuario, double media);
 }

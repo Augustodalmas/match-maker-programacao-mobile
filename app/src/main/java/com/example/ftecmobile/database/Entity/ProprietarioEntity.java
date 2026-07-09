@@ -27,6 +27,9 @@ public class ProprietarioEntity {
     @ColumnInfo(name = "cnpj")
     private String cnpj;
 
+    @ColumnInfo(name = "media")
+    private double media;
+
     public int getId() {
         return id;
     }
@@ -49,5 +52,13 @@ public class ProprietarioEntity {
 
     public void setCnpj(String cnpj) {
         this.cnpj = cnpj;
+    }
+
+    public double getMedia() {
+        return media;
+    }
+
+    public void setMedia(double media) {
+        this.media = media;
     }
 }
