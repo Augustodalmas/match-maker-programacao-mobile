@@ -1,0 +1,77 @@
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/descobrirPartidasFragment">
+
+    <fragment
+        android:id="@+id/partidasFragment"
+        android:name="com.example.ftecmobile.ui.PartidasFragment"
+        />
+
+    <fragment
+        android:id="@+id/partidaDetalheFragment"
+        android:name="com.example.ftecmobile.ui.PartidaDetalheFragment"
+        />
+
+    <fragment
+        android:id="@+id/conviteJogadoresFragment"
+        android:name="com.example.ftecmobile.ui.ConviteJogadoresFragment"
+        />
+
+    <fragment
+        android:id="@+id/editarPerfilFragment"
+        android:name="com.example.ftecmobile.ui.EditarPerfilFragment"
+        />
+
+    <fragment
+        android:id="@+id/descobrirPartidasFragment"
+        android:name="com.example.ftecmobile.ui.DescobrirPartidasFragment"
+        />
+
+    <fragment
+        android:id="@+id/historicoPartidasFragment"
+        android:name="com.example.ftecmobile.ui.HistoricoPartidasFragment"
+        />
+
+    <fragment
+        android:id="@+id/partidaDetalhesJogadoresFragment"
+        android:name="com.example.ftecmobile.ui.PartidaDetalhesJogadoresFragment"
+        />
+
+    <fragment
+        android:id="@+id/perfilFragment"
+        android:name="com.example.ftecmobile.ui.PerfilFragment"
+        />
+
+    <fragment
+        android:id="@+id/cadastroPartidaFragment"
+        android:name="com.example.ftecmobile.ui.CadastroPartidaFragment"
+        />
+
+    <fragment
+        android:id="@+id/cadastroQuadraFragment"
+        android:name="com.example.ftecmobile.ui.CadastrarQuadraFragment"
+        />
+
+    <fragment
+        android:id="@+id/cadastroEnderecoFragment"
+        android:name="com.example.ftecmobile.ui.CadastroEnderecoFragment"
+        />
+
+    <fragment
+        android:id="@+id/resultadoPartidaFragment"
+        android:name="com.example.ftecmobile.ui.ResultadoPartidaFragment"
+        />
+
+    <fragment
+        android:id="@+id/avaliacoesFragment"
+        android:name="com.example.ftecmobile.ui.AvaliacoesFragment"
+        />
+
+    <fragment
+        android:id="@+id/listaQuadrasFragment"
+        android:name="com.example.ftecmobile.ui.ListaQuadrasFragment"
+        />
+
+</navigation>

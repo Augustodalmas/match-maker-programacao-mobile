@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        style="@style/LabelDark"
+        android:text="HORÁRIO INICIO"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        style="@style/InputDark"
+        android:id="@+id/etHorarioInicio"
+        android:hint="Selecione o horário de início"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:focusable="false"
+        android:clickable="true"
+        android:cursorVisible="false"/>
+
+    <TextView
+        style="@style/LabelDark"
+        android:text="HORÁRIO FINAL"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        style="@style/InputDark"
+        android:id="@+id/etHorarioFim"
+        android:hint="Selecione o horário de encerramento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:focusable="false"
+        android:clickable="true"
+        android:cursorVisible="false"/>
+
+    <TextView
+        style="@style/LabelDark"
+        android:text="DIAS DISPONÍVEIS"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"/>
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupDias"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSeg"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seg"
+            app:chipBackgroundColor="@color/chip_day_bg"
+            android:textColor="@color/chip_day_text"
+            app:chipStrokeColor="#2E7D32"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipTer"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ter"
+            app:chipBackgroundColor="@color/chip_day_bg"
+            android:textColor="@color/chip_day_text"
+            app:chipStrokeColor="#2E7D32"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipQua"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Qua"
+            app:chipBackgroundColor="@color/chip_day_bg"
+            android:textColor="@color/chip_day_text"
+            app:chipStrokeColor="#2E7D32"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipQui"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Qui"
+            app:chipBackgroundColor="@color/chip_day_bg"
+            android:textColor="@color/chip_day_text"
+            app:chipStrokeColor="#2E7D32"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSex"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sex"
+            app:chipBackgroundColor="@color/chip_day_bg"
+            android:textColor="@color/chip_day_text"
+            app:chipStrokeColor="#2E7D32"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSab"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sáb"
+            app:chipBackgroundColor="@color/chip_day_bg"
+            android:textColor="@color/chip_day_text"
+            app:chipStrokeColor="#2E7D32"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipDom"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dom"
+            app:chipBackgroundColor="@color/chip_day_bg"
+            android:textColor="@color/chip_day_text"
+            app:chipStrokeColor="#2E7D32"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"/>
+
+    </com.google.android.material.chip.ChipGroup>
+
+</merge>

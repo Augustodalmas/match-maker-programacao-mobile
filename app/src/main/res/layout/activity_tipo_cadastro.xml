@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/bg_main_light">
+
+    <TextView
+        style="@style/TitleLight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:text="Tipo de Cadastro"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <TextView
+        style="@style/LabelLight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:text="Como você pretende utilizar a plataforma? Escolha seu perfil para começar a jogar."
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp"/>
+
+    <LinearLayout
+        android:id="@+id/cardJogador"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_option_light"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            style="@style/LabelLight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="JOGADOR"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            style="@style/LabelLight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Encontre partidas, gerencie seu time e mostre seu talento em campo."
+            android:textSize="13sp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/cardProprietario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_option_light"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            style="@style/LabelLight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PROPRIETÁRIO"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            style="@style/LabelLight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alugue suas quadras, gerencie horários e maximize sua receita."
+            android:textSize="13sp"/>
+    </LinearLayout>
+
+    <android.widget.Button
+        android:id="@+id/btnProximo"
+        style="@style/ButtonPrimary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp"
+        android:text="Próximo Passo"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            style="@style/LabelLight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Já possui uma conta? "
+            android:textSize="12sp"/>
+
+        <Button
+            android:id="@+id/btnFazerLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fazer Login"
+            android:textColor="@color/primary_green_light"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:background="@android:color/transparent" />
+
+    </LinearLayout>
+
+</LinearLayout>

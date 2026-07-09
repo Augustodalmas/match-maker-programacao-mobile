@@ -1,0 +1,53 @@
+package com.example.ftecmobile.database.Entity;
+
+import androidx.room.ColumnInfo;
+import androidx.room.Entity;
+import androidx.room.ForeignKey;
+import androidx.room.Index;
+import androidx.room.PrimaryKey;
+
+@Entity(
+        tableName = "proprietario",
+        foreignKeys = @ForeignKey(
+                entity = UsuarioEntity.class,
+                parentColumns = "id",
+                childColumns = "idUsuario",
+                onDelete = ForeignKey.CASCADE
+        ),
+        indices = {@Index(value = "idUsuario", unique = true)}
+)
+public class ProprietarioEntity {
+
+    @PrimaryKey(autoGenerate = true)
+    private int id;
+
+    @ColumnInfo(name = "idUsuario")
+    private int idUsuario;
+
+    @ColumnInfo(name = "cnpj")
+    private String cnpj;
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public int getIdUsuario() {
+        return idUsuario;
+    }
+
+    public void setIdUsuario(int idUsuario) {
+        this.idUsuario = idUsuario;
+    }
+
+    public String getCnpj() {
+        return cnpj;
+    }
+
+    public void setCnpj(String cnpj) {
+        this.cnpj = cnpj;
+    }
+}
